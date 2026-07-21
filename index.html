@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Birthday Cake For Samira!!!</title>
+    <title>Поздравление с днём рождения</title>
+    <link rel="icon" href="./img/happyBirthday_icon.png" />
     <style>
       @import url(https://fonts.googleapis.com/css?family=Lato:300italic);
 
@@ -129,14 +130,26 @@
       }
 
       .text {
-        color: #8b6a60;
-        font-family: "Lato", sans-serif;
-        font-weight: 300;
+        color: #78574d;
         font-style: italic;
         text-align: center;
-        h1 {
-          font-size: 1.4em;
-        }
+        margin-top: 20px;
+        padding: 0 10px;
+      }
+
+      .text h1 {
+        font-size: clamp(1.4rem, 4vw, 2.2rem);
+        margin-bottom: 12px;
+        font-weight: 700;
+      }
+
+      .text h3 {
+        font-size: clamp(0.95rem, 2.5vw, 1.2rem);
+        font-weight: 300;
+        line-height: 1.5;
+      }
+      .name {
+        color: #a56956;
       }
     </style>
   </head>
@@ -379,11 +392,10 @@
       <rect x="10" y="475.571" fill="#fefae9" width="180" height="4" />
     </svg>
     <div class="text">
-      <h1>happy birthday!</h1>
-      <h2 class="name">Samira:)</h2>
-      <h3 class="happy">
-        С днём рождения! 🎂🎉Всегда оставайся такой же доброй и умной.Пусть всё,
-        что ты задумала, обязательно получится, а жизнь радует приятными
+      <h1>С днем рождения, <span class="name">Samira:)</span></h1>
+      <h3>
+        С днём рождения! 🎂🎉 Всегда оставайся такой же доброй и умной. Пусть
+        всё, что ты задумала, обязательно получится, а жизнь радует приятными
         сюрпризами. Хорошо отпраздновать и получить кучу классных эмоций
         сегодня! 🥳🌷
       </h3>
